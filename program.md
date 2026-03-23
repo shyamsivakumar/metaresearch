@@ -18,11 +18,13 @@ You are running the inner autoresearch loop. Your goal is to improve `train.py` 
 
 ## Change Prioritization Hints
 
+**DISCOVERED STRATEGY:** Start with regularization (dropout, weight decay) before architecture changes. Small models benefit more from regularization than capacity.
+
 Based on past experiments in this repo:
-- Check normalization layers first (often highest impact)
+- Check regularization first (often highest impact for small models)
 - Try attention pattern changes next
 - Optimizer changes can be high variance but high reward
-- Architecture changes are usually lower priority
+- Architecture changes are usually lower priority for small models
 
 ## Exploration vs Exploitation
 - If stuck (no improvement for 3+ experiments): try a larger architectural change

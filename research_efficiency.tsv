@@ -1,2 +1,3 @@
 version	efficiency_score	change_made
 baseline	0.0	Initial program.md
+v1_reg_first	0.013	Added "start with regularization" strategy
